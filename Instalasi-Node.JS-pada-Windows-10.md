@@ -1,14 +1,14 @@
 Node.JS merupakan suatu perangkat lunak yang digunakan untuk mengembangkan aplikasi berbasis web dengan bahasa pemrograman Javascript. Node.JS berfungsi untuk melengkapi Javascript agar dapat berjalan pada sisi server.
 
-### Cara Kerja Node.js
+### Cara Kerja Node.JS
 
-Cara kerja Node JS berbeda dibandingkan bahasa pemrograman lain. Jika bahasa pemrograman lain memiliki cara kerja yang bersifat blocking, maka perangkat lunak ini bersifat non-blocking yang serupa dengan cara kerja Javascript. Yang mana perangkat lunak ini dalam menghandel event bekerja secara basis event baru selanjutnya dilakukan pengalihan ke kode pemrograman selanjutnya.
+Cara kerja Node.JS berbeda dibandingkan bahasa pemrograman lain. Jika bahasa pemrograman lain memiliki cara kerja yang bersifat blocking, maka perangkat lunak ini bersifat non-blocking yang serupa dengan cara kerja Javascript. Yang mana perangkat lunak ini dalam menghandel event bekerja secara basis event baru selanjutnya dilakukan pengalihan ke kode pemrograman selanjutnya.
 
 ### Ekosistem Sistem Operasi Pada perangkat Saya
 
 Saya menggunakan sistem operasi Windows 10.
 
-### Langkah-langkah instalasi NodeJS :
+### Langkah-langkah instalasi Node.JS :
 
 1. Download Node.JS Installer pada website https://nodejs.org/download/
 
