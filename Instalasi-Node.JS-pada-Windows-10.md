@@ -10,9 +10,9 @@ Saya menggunakan sistem operasi Windows 10.
 
 ### Langkah-langkah instalasi Node.JS :
 
-1. Download Node.JS Installer pada website https://nodejs.org/download/
+1. Download node.js Installer pada website https://nodejs.org/download/
 
-2. Pilih versi Node.JS yang akan didownload sesuai yang diinginkan
+2. Pilih versi node.js yang akan didownload sesuai yang diinginkan
 
 3. Jalankan file msi yang sudah didownload
 
@@ -20,7 +20,7 @@ Saya menggunakan sistem operasi Windows 10.
 
 6. Kemudian restart komputer 
 
-7. Setelah melakukan restart kemudian buka command prompt, untuk melihat versi node js dan versi npm yang terinstall
+7. Setelah melakukan restart kemudian buka command prompt, untuk melihat versi node.js dan versi npm yang terinstall
 gunakan perintah :
    ```
    node -v 
