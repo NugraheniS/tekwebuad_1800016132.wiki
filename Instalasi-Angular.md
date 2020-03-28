@@ -10,7 +10,7 @@
    ```
    ![](https://github.com/NugraheniS/tekwebuad_1800016132/blob/master/angular.jpg) 
 
-3. Untuk melihat versinya dapat dilihat dengan perintah : 
+3. Setelah terinstal dapat melihat versi angularnya dengan perintah : 
    ```
    ng --version
    ```
@@ -24,7 +24,7 @@
    ```
    ![](https://github.com/NugraheniS/tekwebuad_1800016132/blob/master/angular2.jpg)
 
-2. Setelah itu masuk kedalam folder tekweb1800016132 dengan perintah : 
+2. Setelah itu masuk kedalam folder tekweb1800016132  
    ```
    cd tekweb1800016132
    ```
