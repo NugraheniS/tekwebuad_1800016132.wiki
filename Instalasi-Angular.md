@@ -1,4 +1,4 @@
-### langkah-langkah melakukan Instalasi Angular :
+### Langkah-langkah melakukan instalasi Angular :
  
 1. Pertama buka command prompt atau cmd
 
