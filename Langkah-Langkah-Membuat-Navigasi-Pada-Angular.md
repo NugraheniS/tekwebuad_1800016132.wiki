@@ -23,9 +23,8 @@
    
    ![](https://github.com/NugraheniS/tekwebuad_1800016132/blob/master/Pictures/6.jpg)
 
-6. Lalu buka file app-routing.module.ts, kemudian import component halamannya. Setelah itu pada
-   routes atur routingnya dengan membuat objek baru sesuai dengan halaman navigasi yang telah dibuat, misalnya pada home 
-   maka : 
+6. Lalu buka file app-routing.module.ts, kemudian import component halamannya. Setelah itu pada routes atur routingnya 
+   dengan membuat objek baru sesuai dengan halaman navigasi yang telah dibuat, misalnya pada home maka : 
    ```
    {
    path:'home',
@@ -35,7 +34,7 @@
 
    ![](https://github.com/NugraheniS/tekwebuad_1800016132/blob/master/Pictures/7.jpg)
 
-7. Kemudian buka file halaman-utama.html, lalu tambahkan menu navigasi dengan menggunakan tag ul li dan juga tambahkan    
+7. Kemudian buka file halaman-utama.html, lalu tambahkan menu navigasi dengan menggunakan tag ul li dan juga tambahkan   
    properti routerLink=' '.
 
    ![](https://github.com/NugraheniS/tekwebuad_1800016132/blob/master/Pictures/8.jpg)
